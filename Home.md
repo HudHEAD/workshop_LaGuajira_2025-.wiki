@@ -2,6 +2,7 @@
 
 ### Analizando y repensando Brisas del Norte. Exploración y estudio de un asentamiento informal a través de herramientas virtuales y co-diseño digital.
 
+## Estructura de la Wiki
 
  -  le guiará a través de las distintas etapas del taller. También contiene las bases teóricas y la información logística del taller.
  - En Adquisición de datos se detallan los métodos de análisis necesarios para documentar las zonas objeto de estudio. Esto incluye la toma de fotografías de los paisajes sonoros, la recogida de testimonios y la captura de los vídeos utilizados en la reconstrucción 3D. 
